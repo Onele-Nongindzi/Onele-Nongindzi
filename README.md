@@ -1,40 +1,65 @@
-Hi there, I'm Onele 👋
-Welcome to my GitHub profile! I'm a passionate developer who loves to work on Web Development, Data Science, Mobile Apps, etc. I enjoy building projects that make a difference and constantly learning new technologies. Here's a bit about me:
+# 👋 Hi, I'm Onele Nongindzi
 
-🌱 Currently learning: React.js and Node.js to build full-stack web applications and enhance my JavaScript skills.
+I'm a passionate Full Stack Developer intern at Capaciti with hands-on experience in both front-end and back-end technologies. I love building meaningful, user-centric applications — from data-driven dashboards to interactive web tools. I'm always learning and enjoy sharing what I build.
 
-🔭 I’m currently working on: A Movie Database web app with a group using React.js.
+---
 
-💬 Ask me about: JavaScript, Node.js, React.js, Express.js, and API integration. I'm passionate about building interactive web applications and improving user experiences.
+## 🛠️ Tech Stack
 
-⚡ Fun fact: I love playing netball in my free time and enjoy solving complex puzzles. Also, I can code while listening to music or podcasts!
+**Frontend:** HTML, CSS, JavaScript, Bootstrap, React.js  
+**Backend:** Node.js, Express.js, Java (Spring Boot)  
+**Tools:** Git, GitHub, VS Code, Eclipse  
+**Database:** MongoDB, MySQL, H2  
+**Other:** REST APIs, Postman, Netlify, GitHub Pages  
 
-🌐 Find Me Online
-LinkedIn: www.linkedin.com/in/onele-nongindzi-a27683321
-Website/Blog: https://onele-nongindzi.github.io/portfolio/
-Email: onelenongindzi@gmail.com
-📫 How to reach me
-Feel free to reach out to me via email/LinkedIn, and I'd be happy to collaborate on projects, share ideas, or help you out with any coding problems!
+---
 
-🚀 Projects I’m working on
-Here are a few projects you might want to check out:
+## 🔭 Current Projects
 
-🚀 Projects I’m working on
-Personal Portfolio
-A website showcasing my skills, projects, and achievements. It's a reflection of my journey as a developer and a great way to introduce myself to potential employers and collaborators.
-Portfolio Repo
+- 🎬 **[Movie Database](https://github.com/Onele-Nongindzi/movie-app-onele)**  
+  A personalized React.js app using the TMDb API to search and view movie details with dynamic routing, responsive design, and clean UI.
 
-List App
-A task management app built with JavaScript, Node.js, HTML, CSS, and Express.js. This app allows users to create, update, and delete tasks, making it an efficient way to stay organized.
-TO-DO-List App Repo
+- 🖥️ **[Personal Portfolio](https://github.com/Onele-Nongindzi/portfolio)**  
+  A responsive, animated portfolio website built with HTML, CSS, and JavaScript to showcase my skills and experience.
 
-Movie Database
-A group project where we're building a web app to search for movies, view details, and explore popular films. Built using React.js, it integrates with the Movie Database API. Currently a work in progress by me and my team.
-Movie Database Repo
+- ✅ **[TO-DO List App](https://github.com/Onele-Nongindzi/TO-DO-LIST-APP)**  
+  A task manager built with Node.js and Express.js for organizing daily activities with add/edit/delete functionality.
 
-If you’re working on something interesting or want to discuss new tech trends, feel free to open an issue or send me a PR! I’m always up for learning and contributing to open-source.
+- 🤖 **[R2D2 Morse Translator](https://github.com/Onele-Nongindzi/r2d2-morse-translator)**  
+  A web-based Morse code translator with a sci-fi interface, featuring droid-style sound effects.
 
-📝 Resume
-You can find my full resume here: [Link to your online resume or portfolio]
+- 🇿🇦 **[Validate SA ID](https://github.com/Onele-Nongindzi/Validate-SA-ID)**  
+  A Java application to validate South African ID numbers using checksum algorithms and structural rules.
 
-Thanks for visiting my GitHub! 🚀 update this read me
+---
+
+## 🌱 Currently Learning
+
+- Advanced React.js (Hooks, Context API, Routing)
+- Spring Boot (REST APIs, Authentication)
+- Full-stack integration with React & Spring
+
+---
+
+## 📫 Connect With Me
+
+- 📧 **Email:** [onelenongindzi@gmail.com](mailto:onelenongindzi@gmail.com)  
+- 💼 **LinkedIn:** [linkedin.com/in/onele-nongindzi-a27683321](https://www.linkedin.com/in/onele-nongindzi-a27683321)  
+- 🌐 **Portfolio:** [onele-nongindzi.github.io/portfolio](https://onele-nongindzi.github.io/portfolio/)
+
+---
+
+## ⚡ Fun Facts
+
+- I play netball to unwind and love challenging puzzles.
+- I enjoy coding while listening to music or podcasts — it's my creative zone!
+
+---
+
+## 📄 Resume
+
+📌 [View My Resume](https://onele-nongindzi.github.io/portfolio/resume)
+
+---
+
+Thank you for visiting my GitHub! Let's build something awesome together 🚀
