@@ -1,47 +1,51 @@
-# Hi there, I'm Onele 👋
+# 👋 Hi there, I'm Onele Nongindzi
 
-Welcome to my GitHub profile! I'm a passionate developer who loves to work on Web Development, Data Science, Mobile Apps, etc. I enjoy building projects that make a difference and constantly learning new technologies. Here's a bit about me:
+Welcome to my GitHub profile! I'm a passionate and curious developer focused on building web applications, learning modern tech stacks, and contributing to impactful projects.
 
-- 🌱 **Currently learning:** **React.js** and **Node.js** to build full-stack web applications and enhance my JavaScript skills.
-  
-- 🔭 **I’m currently working on:** A **Movie Database** web app with a group using **React.js**.
+---
 
-- 💬 **Ask me about:** **JavaScript**, **Node.js**, **React.js**, **Express.js**, and **API integration**. I'm passionate about building interactive web applications and improving user experiences.
+## 🚀 About Me
 
-- ⚡ **Fun fact:** I love playing **netball** in my free time and enjoy solving complex puzzles. Also, I can **code while listening to music or podcasts**!
+- 🌱 **Currently Learning:** React.js & Node.js to build full-stack web apps and level up my JavaScript expertise.
+- 🔭 **Currently Working On:** A Movie Database app (originally a group project, now personalized) using React.js and TMDb API.
+- 💬 **Ask Me About:** JavaScript, React.js, Node.js, Express.js, REST APIs — I enjoy building interactive apps and user-centric solutions.
+- ⚡ **Fun Fact:** I love netball, solving logic puzzles, and coding while listening to podcasts!
 
+---
 
-## 🌐 Find Me Online
+## 🌐 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/onele-nongindzi-a27683321
-- Website/Blog: https://onele-nongindzi.github.io/portfolio/
-- Email: onelenongindzi@gmail.com
-## 📫 How to reach me
+- 💼 [LinkedIn](https://www.linkedin.com/in/onele-nongindzi-a27683321)
+- 🌍 [Portfolio Website](https://onele-nongindzi.github.io/portfolio/)
+- 📧 Email: onelenongindzi@gmail.com
 
-Feel free to reach out to me via email/LinkedIn, and I'd be happy to collaborate on projects, share ideas, or help you out with any coding problems!
+---
 
-## 🚀 Projects I’m working on
+## 💻 Projects I’m Proud Of
 
-Here are a few projects you might want to check out:
-- ## 🚀 Projects I’m working on
+### 🎨 [Personal Portfolio](https://github.com/Onele-Nongindzi/portfolio)
+A website showcasing my journey, projects, skills, and achievements. Built with HTML, CSS, JavaScript, and libraries like Bootstrap and AOS.
 
-- **Personal Portfolio**  
-  A website showcasing my skills, projects, and achievements. It's a reflection of my journey as a developer and a great way to introduce myself to potential employers and collaborators.  
-  [Portfolio Repo](https://github.com/Onele-Nongindzi/portfolio)
+---
 
-- **List App**  
-  A task management app built with **JavaScript**, **Node.js**, **HTML**, **CSS**, and **Express.js**. This app allows users to create, update, and delete tasks, making it an efficient way to stay organized.  
-  [TO-DO-List App Repo](https://github.com/Onele-Nongindzi/TO-DO-list-app)
+### ✅ [TO-DO List App](https://github.com/Onele-Nongindzi/todo-list-app)
+A simple yet effective task manager built with JavaScript, Node.js, HTML, and Express.js to help users stay organized.
 
-- **Movie Database**  
-  A group project where we're building a web app to search for movies, view details, and explore popular films. Built using **React.js**, it integrates with the [Movie Database API](https://www.themoviedb.org/). Currently a work in progress by me and my team.  
-  [Movie Database Repo](https://github.com/Onele-Nongindzi/movie-database)
+---
 
+### 🎬 [Movie Database](https://github.com/Onele-Nongindzi/movie-app-onele)
+A personalized version of a group project. This React.js app lets users search and view movie details using the TMDb API. Features include dynamic routing, responsive design, and clean UI.
 
-If you’re working on something interesting or want to discuss new tech trends, feel free to open an issue or send me a PR! I’m always up for learning and contributing to open-source.
+---
 
 ## 📝 Resume
 
-You can find my full resume here: [Link to your online resume or portfolio]
+📄 View my resume: [View Resume](https://onele-nongindzi.github.io/portfolio/resume)
 
-Thanks for visiting my GitHub! 🚀
+---
+
+## 🤝 Let's Collaborate
+
+If you're working on something exciting or want to discuss anything from code to tech trends, feel free to reach out. I’m open to collaboration, learning, and contributing to open source.
+
+Thanks for stopping by! 🚀
