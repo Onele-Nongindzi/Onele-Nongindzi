@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Onele Nongindzi
 
-I'm a passionate Full Stack Developer intern at Capaciti with hands-on experience in both front-end and back-end technologies. I love building meaningful, user-centric applications — from data-driven dashboards to interactive web tools. I'm always learning and enjoy sharing what I build.
+Passionate Full Stack Developer building user-centric web applications. Skilled in JavaScript, React, Node.js, and more. Constantly learning and creating impactful projects.
 
 ---
 
@@ -14,7 +14,7 @@ I'm a passionate Full Stack Developer intern at Capaciti with hands-on experienc
 
 ---
 
-## 🔭 Current Projects
+## 🔭 Projects
 
 - 🎬 **[Movie Database](https://github.com/Onele-Nongindzi/movie-app-onele)**  
   A personalized React.js app using the TMDb API to search and view movie details with dynamic routing, responsive design, and clean UI.
