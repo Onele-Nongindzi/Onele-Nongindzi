@@ -108,7 +108,7 @@ A responsive portfolio website created to showcase my skills, projects, experien
 
 ## ✅ To-Do List Application
 
-**Node.js • Express.js**
+**HTML • CSS • JavaScript**
 
 A task management application for organizing daily activities.
 
