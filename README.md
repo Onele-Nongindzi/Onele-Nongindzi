@@ -3,9 +3,7 @@
 ### 💻 Junior Software Developer | Front-End Developer | IT Graduate
 
 I'm a software developer passionate about building **clean, responsive, and user-focused web applications**.
-
 I have hands-on experience working with **React.js, JavaScript, HTML, CSS, Tailwind CSS, Node.js, Java, Spring Boot, REST APIs, and databases**.
-
 I enjoy solving problems, learning new technologies, and turning ideas into practical software.
 
 ---
