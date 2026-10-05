@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Onele Nongindzi
 
-### 💻 Junior Software Developer | Front-End Developer | IT Graduate
+### 💻 Junior Software Developer | Full-Stack Developer | IT Graduate
 
 I'm a software developer passionate about building **clean, responsive, and user-focused web applications**.
 I have hands-on experience working with **React.js, JavaScript, HTML, CSS, Tailwind CSS, Node.js, Java, Spring Boot, REST APIs, and databases**.
@@ -148,14 +148,13 @@ A Java application that validates South African ID numbers using structural rule
 
 I'm continuously developing my skills in:
 
-* ⚛️ Advanced React.js
+* ⚛️ Next JS
 * 🔷 TypeScript
 * ☕ Spring Boot
 * 🔐 Authentication & Security
 * 🌐 REST API development
 * 🧪 Software testing
 * 🐳 Docker
-* 🔗 Full-stack React & Spring applications
 
 ---
 
